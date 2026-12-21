@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.sql-memory-v11/
+.pytest_cache/
+.ruff_cache/
+*.whl
+.env
+.env.*
+*.zip
+*.log
+.agents/
+.claude/

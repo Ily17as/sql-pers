@@ -1,0 +1,4 @@
+interface:
+  display_name: "SQL Memory v11"
+  short_description: "Learn scoped SQL preferences from user corrections"
+  default_prompt: "Use $sql-memory-v11 to apply my saved SQL preferences to this query."
