@@ -12,3 +12,8 @@ __pycache__/
 *.log
 .agents/
 .claude/
+
+# Downloaded observations and local replay artifacts
+/research/evidence/
+/research/.download-*/
+/research/reproduced*/

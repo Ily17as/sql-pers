@@ -1,0 +1,21 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1.70cm,y=.045cm]
+\draw[thin] (0,0) -- (7.2,0);
+\foreach \y in {0,25,50,75,100}{
+ \draw[black!28] (0,\y) -- (7.15,\y);
+ \node[anchor=east] at (-.06,\y) {\y\%};}
+\foreach \x/\n in {0/1,1/16,2/24,3/25,4/64,5/256,6/512,7/1024}{
+ \node[anchor=north] at (\x,-2) {\n};}
+\draw[thick,dashed] (0,100) -- (2,100) -- (3,96) -- (4,37.5) -- (5,9.375) -- (6,4.6875) -- (7,2.34375);
+\foreach \x/\y in {0/100,1/100,2/100,3/96,4/37.5,5/9.375,6/4.6875,7/2.34375}{
+ \draw[thick,fill=white] (\x,\y) circle [radius=2.6pt];}
+\draw[very thick] (0,100)--(7,100);
+\foreach \x in {0,...,7}{\fill (\x,100) circle [radius=1.6pt];}
+\node[anchor=south east] at (7,101) {v11};
+\node[anchor=west] at (4.25,36) {v10};
+\node at (3.5,-25) {Active definitions on a single field};
+\end{tikzpicture}
+\caption[Retrieval as the number of definitions grows]{Share of active definitions retrieved exactly. Horizontal positions denote successive test sizes. The first three results coincide.}
+\label{fig:scale}
+\end{figure}

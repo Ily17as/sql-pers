@@ -1,0 +1,8 @@
+﻿run,method,updates,update_correct,state_exact,lost,probes,context_exact,stale
+local,incremental,129,129,129,0,183,183,0
+local,profile_scan,129,129,129,0,183,183,0
+local,full_replay,129,129,129,0,183,183,0
+v1,incremental,129,129,129,0,183,183,0
+v1,llm_profile,129,98,67,55,183,119,28
+v2,incremental,83,83,83,0,97,97,0
+v2,llm_profile_v2,83,77,54,14,97,83,8

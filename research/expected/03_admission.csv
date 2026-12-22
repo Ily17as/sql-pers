@@ -1,0 +1,11 @@
+﻿bank,policy,n,expected,tp,fp,fn
+test,v2,88,28,8,1,20
+test,learned_feedback_selective,88,28,1,0,27
+test,learned_sql_selective,88,28,0,0,28
+test,learned_argmax,88,28,24,47,4
+test,without_task,88,28,0,0,28
+test,without_fragment,88,28,10,1,18
+fresh,decisions,96,32,6,0,26
+fresh,pooled_decisions,96,32,4,0,28
+regression,decisions,88,28,7,1,21
+regression,pooled_decisions,88,28,8,1,20

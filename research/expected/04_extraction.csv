@@ -1,0 +1,5 @@
+﻿bank,extractor,edits,expected,recovered,missed,off_target,whole_correct,whole_unresolved,whole_wrong_resolved,whole_false_equivalence
+fresh,v7,32,20,7,13,0,11,21,0,0
+fresh,v8,32,20,17,3,0,28,4,0,0
+regression,v7,34,21,19,2,0,26,8,0,0
+regression,v8,34,21,21,0,0,33,1,0,0

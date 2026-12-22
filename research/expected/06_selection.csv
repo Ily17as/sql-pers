@@ -1,0 +1,7 @@
+﻿bank,mode,n,exact,expected,correct,missed,extra,context_bytes
+fresh,indexed,64,63,49,48,1,0,98716
+fresh,scan,64,63,49,48,1,0,98716
+fresh,profile_scope,64,12,49,49,0,141,380481
+actual,indexed,24,18,21,15,6,0,19574
+actual,scan,24,18,21,15,6,0,19574
+actual,profile_scope,24,17,21,15,6,1,21267

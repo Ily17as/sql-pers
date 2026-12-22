@@ -9,6 +9,18 @@ SELECT COALESCE(depot, 'new') AS d
 FROM cargo WHERE weight >= 99
 ```
 
+## Reproduce the thesis
+
+[View all 11 experimental tables](research/expected/THESIS.md) · [Run the study](research/README.md) · [Инструкция на русском](research/README.ru.md)
+
+Run this command from the repository root with Python 3.12.
+
+```sh
+python3.12 -B research/reproduce.py
+```
+
+The first run downloads the [versioned evidence](https://github.com/Ily17as/sql-pers/releases/tag/thesis-v11.0) (171 MiB), verifies it and rebuilds the results from recorded observations. No model key is needed. The [full replay](research/README.md#full-replay) also executes SQL checks and tests the public skill against the recorded histories. The agent installer skips this download.
+
 ## Install by sending a link
 
 Open the **target project** in [Codex](https://developers.openai.com/codex/skills/) or [Claude Code](https://code.claude.com/docs/en/skills). Send this message to the agent.
@@ -47,7 +59,7 @@ Use synthetic or sanitized examples. State can contain schema names, feedback ex
 
 The [algorithm guide](docs/algorithm.md) walks through the four stages and links to the implementation. The [agent instructions](skills/sql-memory-v11/SKILL.md) cover the normal workflow. The [test guide](docs/testing.md) explains how to verify the adapter. The [research note](docs/research.md) separates the thesis measurements from these installation checks.
 
-Changes are recorded in [OpenSpec](openspec/specs/sql-memory-agent-skill/spec.md). Maintainers with the OpenSpec CLI can run `openspec validate --all --strict` in this checkout.
+OpenSpec covers the [skill](openspec/specs/sql-memory-agent-skill/spec.md) and [research replay](openspec/specs/thesis-reproduction/spec.md). Maintainers with the OpenSpec CLI can run `openspec validate --all --strict` in this checkout.
 
 ## License
 

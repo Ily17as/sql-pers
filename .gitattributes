@@ -1,1 +1,4 @@
 * text=auto eol=lf
+
+# Preserve the experimental CSV encoding and line endings for byte comparisons.
+research/expected/*.csv -text whitespace=cr-at-eol

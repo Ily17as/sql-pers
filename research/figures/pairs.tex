@@ -1,0 +1,32 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=.235cm,y=.95cm]
+\foreach \x in {0,10,20,30}{
+ \draw[black!25] (\x,.5)--(\x,6.45);
+ \node[anchor=north] at (\x,.42) {\x};}
+\node[anchor=south] at (15,6.55) {Token expense (USD $\times 10^{-3}$)};
+\node[anchor=south] at (40,6.55) {Joint, out of 12};
+\node at (40,6.32) {};
+\foreach \y/\family/\g/\p/\jg/\jp in {
+ 6/Mixed edit/14.331/23.742/10/11,
+ 5/Replacement/11.5755/26.34375/12/11,
+ 4/Temporary style/12.534/23.66295/12/11,
+ 3/Linked definition/13.71525/24.63675/11/12,
+ 2/Temporary definition/12.6645/29.9355/12/12,
+ 1/Withdrawal/14.26725/22.5288/12/11}{
+ \node[anchor=east] at (-.5,\y) {\family};
+ \draw[thick] (\g,\y)--(\p,\y);
+ \fill (\g,\y) circle [radius=3.1pt];
+ \draw[thick,fill=white] (\p,\y) circle [radius=3.1pt];
+ \node at (36,\y) {\jg};
+ \node at (44,\y) {\jp};}
+\fill (36,.12) circle [radius=3.1pt];
+\draw[thick,fill=white] (44,.12) circle [radius=3.1pt];
+\fill (6,-.65) circle [radius=3.1pt];
+\node[anchor=west] at (7,-.65) {Graph};
+\draw[thick,fill=white] (19,-.65) circle [radius=3.1pt];
+\node[anchor=west] at (20,-.65) {Full profile};
+\end{tikzpicture}
+\caption[Token charges and joint successes by history pair]{Paired token charges and joint successes. The length of a line is the saving for that pair. Counts on the right follow the same marker order.}
+\label{fig:pairs}
+\end{figure}

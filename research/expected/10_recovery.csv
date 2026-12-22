@@ -1,0 +1,11 @@
+﻿position,arm,assigned,available,joint
+immediate,control,8,8,0
+immediate,corrected,8,8,8
+transfer,corrected,8,8,8
+transfer,control,8,8,5
+delayed,control,8,7,0
+delayed,corrected,8,8,8
+boundary,corrected,8,8,8
+boundary,control,8,8,8
+return,control,8,8,0
+return,corrected,8,8,8
